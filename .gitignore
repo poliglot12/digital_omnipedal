@@ -1,0 +1,26 @@
+# PlatformIO build output and downloaded libraries
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# VS Code: keep shared recommendations, ignore machine-specific files
+.vscode/*
+!.vscode/extensions.json
+
+# Firmware binaries (CI builds them; never commit)
+*.hex
+*.elf
+*.bin
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
